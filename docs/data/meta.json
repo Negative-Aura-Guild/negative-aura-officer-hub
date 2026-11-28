@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-28T10:24:27Z",
+ "generatedAt": "2026-11-28T18:56:12Z",
  "sources": {
   "applicants": "ok",
-  "calendar": "ok",
-  "droptimizers": "ok",
+  "calendar": "error:503",
+  "droptimizers": "error:503",
   "logs": "ok",
   "loot": "ok",
-  "roster": "ok",
-  "wishlists": "ok"
+  "roster": "error:503",
+  "wishlists": "error:503"
  }
 }
