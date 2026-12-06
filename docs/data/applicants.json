@@ -58,7 +58,7 @@
     "ioScore": 3869,
     "progress": "8/9 M",
     "rioProfile": "https://raiderio.com/characters/us/area-52/Fortressw",
-    "spec": "Arms"
+    "spec": "Fury"
    },
    "rioError": null,
    "rioUrl": "https://raider.io/characters/us/area-52/Fortressw",
@@ -76,7 +76,7 @@
    "notes": "No",
    "rio": {
     "class": "Priest",
-    "ilvl": 335,
+    "ilvl": 335.625,
     "ioScore": 3335,
     "progress": "3/9 M",
     "rioProfile": "https://raiderio.com/characters/us/illidan/Uoepriest",
