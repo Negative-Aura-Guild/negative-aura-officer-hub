@@ -2,6 +2,17 @@
  "guildPage": "https://www.warcraftlogs.com/guild/reports-list/738983",
  "reports": [
   {
+   "code": "YC3PKwLvNrMgTxza",
+   "durationMin": 69,
+   "end": 1796783113227,
+   "owner": "adrum67",
+   "start": 1796778952962,
+   "title": "Ula'tek 12-8-26",
+   "url": "https://www.warcraftlogs.com/reports/YC3PKwLvNrMgTxza",
+   "zone": "The Venomous Abyss",
+   "zoneId": 53
+  },
+  {
    "code": "68aRTKBjwVC9AXLd",
    "durationMin": 195,
    "end": 1796358692900,
@@ -264,17 +275,6 @@
    "url": "https://www.warcraftlogs.com/reports/zQWmBH3YwLK8rRXa",
    "zone": "Mythic+ Season 2",
    "zoneId": 55
-  },
-  {
-   "code": "t1PJKfNdZkVWDqTA",
-   "durationMin": 186,
-   "end": 1790911803667,
-   "owner": "adrum67",
-   "start": 1790900616628,
-   "title": "Twin Fangs 10-1-26",
-   "url": "https://www.warcraftlogs.com/reports/t1PJKfNdZkVWDqTA",
-   "zone": "The Venomous Abyss",
-   "zoneId": 53
   }
  ]
 }

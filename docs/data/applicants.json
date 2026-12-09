@@ -54,7 +54,7 @@
    "notes": "I love playing this game and want to always get better. Love pumping numbers and killing bosses. Willing to sacrifice some numbers to do mechanics. I learn fast.",
    "rio": {
     "class": "Warrior",
-    "ilvl": 335,
+    "ilvl": 335.438,
     "ioScore": 3882,
     "progress": "8/9 M",
     "rioProfile": "https://raiderio.com/characters/us/area-52/Fortressw",
@@ -120,7 +120,7 @@
    "notes": "Nothing in particular springs to mind.",
    "rio": {
     "class": "Evoker",
-    "ilvl": 335,
+    "ilvl": 335.75,
     "ioScore": 3033,
     "progress": "8/9 M",
     "rioProfile": "https://raiderio.com/characters/us/tichondrius/Berylizal",
@@ -142,7 +142,7 @@
    "notes": "I'm 24, a remote software engineer for a defense contractor, so I'm free every evening from 3pm CT and all weekend. Former Tier 2 Overwatch competitor (2019) and top rank in Marvel Rivals, Apex and Fortnite; I also played and coached college football. When I lock in on a game I don't stop until I'm at the top. I sim on Raidbots, study fights before prog, use DBM, and take feedback without ego.",
    "rio": {
     "class": "Warrior",
-    "ilvl": 336,
+    "ilvl": 336.438,
     "ioScore": 3258,
     "progress": "",
     "rioProfile": "https://raiderio.com/characters/us/darkspear/Huffyy",
@@ -230,11 +230,11 @@
    "notes": "Can reliably handle mechanics and always looking to improve",
    "rio": {
     "class": "Shaman",
-    "ilvl": 333,
+    "ilvl": 332,
     "ioScore": 3600,
     "progress": "9/9 M",
     "rioProfile": "https://raiderio.com/characters/us/tichondrius/Fogel",
-    "spec": "Restoration"
+    "spec": "Elemental"
    },
    "rioError": null,
    "rioUrl": "https://raider.io/characters/us/tichondrius/Fogel",
