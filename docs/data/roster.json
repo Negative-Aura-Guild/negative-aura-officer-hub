@@ -1,5 +1,5 @@
 {
- "characterCount": 46,
+ "characterCount": 43,
  "memberCount": 27,
  "members": [
   {
@@ -19,14 +19,6 @@
      "name": "Dankyâ",
      "realm": "Dalaran",
      "spec": "Protection",
-     "status": "alt"
-    },
-    {
-     "class": "Monk",
-     "inactive": false,
-     "name": "Dankyas",
-     "realm": "Dalaran",
-     "spec": "Brewmaster",
      "status": "alt"
     }
    ],
@@ -59,14 +51,6 @@
      "name": "Coloniel",
      "realm": "Dalaran",
      "spec": "Protection",
-     "status": "alt"
-    },
-    {
-     "class": "Druid",
-     "inactive": false,
-     "name": "Pomelor",
-     "realm": "Dalaran",
-     "spec": "Guardian",
      "status": "alt"
     }
    ],
@@ -451,38 +435,6 @@
    "role": "melee"
   },
   {
-   "battletag": "Rat#12792",
-   "characters": [
-    {
-     "class": "Warlock",
-     "inactive": false,
-     "name": "Jgwife",
-     "realm": "Zul'jin",
-     "spec": "Demonology",
-     "status": "main"
-    },
-    {
-     "class": "Hunter",
-     "inactive": false,
-     "name": "Batann",
-     "realm": "Zul'jin",
-     "spec": "Beast Mastery",
-     "status": "alt"
-    }
-   ],
-   "main": {
-    "class": "Warlock",
-    "inactive": false,
-    "name": "Jgwife",
-    "realm": "Zul'jin",
-    "spec": "Demonology",
-    "status": "main"
-   },
-   "name": "ann",
-   "rank": "Raider",
-   "role": "ranged"
-  },
-  {
    "battletag": null,
    "characters": [
     {
@@ -727,6 +679,30 @@
     "status": "main"
    },
    "name": "Sal",
+   "rank": "Raider",
+   "role": "ranged"
+  },
+  {
+   "battletag": "Spilt#11351",
+   "characters": [
+    {
+     "class": "Shaman",
+     "inactive": false,
+     "name": "Spilt",
+     "realm": "Dalaran",
+     "spec": "Elemental",
+     "status": "main"
+    }
+   ],
+   "main": {
+    "class": "Shaman",
+    "inactive": false,
+    "name": "Spilt",
+    "realm": "Dalaran",
+    "spec": "Elemental",
+    "status": "main"
+   },
+   "name": "Spilt",
    "rank": "Raider",
    "role": "ranged"
   },

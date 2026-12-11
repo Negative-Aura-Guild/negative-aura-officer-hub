@@ -190,24 +190,6 @@
    "spec": "frost"
   },
   {
-   "character": "Batann",
-   "class": "Hunter",
-   "dps": 210846,
-   "importedAt": "2026-09-29T21:40:14.985Z",
-   "profile": "mythic-max",
-   "reportUrl": "https://www.raidbots.com/simbot/report/gxWE2hZw1FNxH12LjzJZZB",
-   "spec": "beastmastery"
-  },
-  {
-   "character": "Jgwife",
-   "class": "Warlock",
-   "dps": 187280,
-   "importedAt": "2026-09-29T21:13:09.656Z",
-   "profile": "mythic-max",
-   "reportUrl": "https://www.raidbots.com/simbot/report/kwnqFHX4w9BZQsqKaxQ2fA",
-   "spec": "demonology"
-  },
-  {
    "character": "Thagin",
    "class": "Warrior",
    "dps": 170230,

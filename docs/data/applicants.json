@@ -54,8 +54,8 @@
    "notes": "I love playing this game and want to always get better. Love pumping numbers and killing bosses. Willing to sacrifice some numbers to do mechanics. I learn fast.",
    "rio": {
     "class": "Warrior",
-    "ilvl": 335.438,
-    "ioScore": 3882,
+    "ilvl": 335,
+    "ioScore": 3896,
     "progress": "8/9 M",
     "rioProfile": "https://raiderio.com/characters/us/area-52/Fortressw",
     "spec": "Arms"
@@ -98,7 +98,7 @@
    "notes": "I think I am a player that prioritizes mechanics over damage. I consider myself someone that learns fast and open to feedback!",
    "rio": {
     "class": "Druid",
-    "ilvl": 335,
+    "ilvl": 335.562,
     "ioScore": 3890,
     "progress": "6/9 M",
     "rioProfile": "https://raiderio.com/characters/us/illidan/Muunragery",
@@ -142,7 +142,7 @@
    "notes": "I'm 24, a remote software engineer for a defense contractor, so I'm free every evening from 3pm CT and all weekend. Former Tier 2 Overwatch competitor (2019) and top rank in Marvel Rivals, Apex and Fortnite; I also played and coached college football. When I lock in on a game I don't stop until I'm at the top. I sim on Raidbots, study fights before prog, use DBM, and take feedback without ego.",
    "rio": {
     "class": "Warrior",
-    "ilvl": 336.438,
+    "ilvl": 336,
     "ioScore": 3258,
     "progress": "",
     "rioProfile": "https://raiderio.com/characters/us/darkspear/Huffyy",
@@ -230,11 +230,11 @@
    "notes": "Can reliably handle mechanics and always looking to improve",
    "rio": {
     "class": "Shaman",
-    "ilvl": 334.188,
+    "ilvl": 336,
     "ioScore": 3600,
     "progress": "9/9 M",
     "rioProfile": "https://raiderio.com/characters/us/tichondrius/Fogel",
-    "spec": "Elemental"
+    "spec": "Restoration"
    },
    "rioError": null,
    "rioUrl": "https://raider.io/characters/us/tichondrius/Fogel",
