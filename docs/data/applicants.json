@@ -98,7 +98,7 @@
    "notes": "I think I am a player that prioritizes mechanics over damage. I consider myself someone that learns fast and open to feedback!",
    "rio": {
     "class": "Druid",
-    "ilvl": 335.562,
+    "ilvl": 335,
     "ioScore": 3891,
     "progress": "6/9 M",
     "rioProfile": "https://raiderio.com/characters/us/illidan/Muunragery",
@@ -120,7 +120,7 @@
    "notes": "Nothing in particular springs to mind.",
    "rio": {
     "class": "Evoker",
-    "ilvl": 335.75,
+    "ilvl": 335,
     "ioScore": 3033,
     "progress": "8/9 M",
     "rioProfile": "https://raiderio.com/characters/us/tichondrius/Berylizal",
@@ -131,6 +131,28 @@
    "uiLink": "",
    "wclUrl": "https://www.warcraftlogs.com/character/id/90927770 (The mythic nek'zali logs are awful because I was stuck on soulwell add duty despite suggesting otherwise as devastation evoker is one if not the worst class for that)",
    "whyJoin": "Two day schedule, talented players who help each other improve (Which I am always interested in and \"good enough\" doesn't exist to me)."
+  },
+  {
+   "applied": "12/16/2026 10:34:50",
+   "battletag": "NghtTTV#1760",
+   "classPref": "Warlock - destro/demo/aff",
+   "discord": "nghtttv",
+   "history": "CE since Castle Natheria through MidnightFalls, missed the wind chime as I was moving and working through internet issues. Currently 5/8 M and working on Ula with pulls to intermission.",
+   "nameServer": "Nght - Area52",
+   "notes": "Personally have been just a bit of a journeyman raider and looking for a more germinate place to call home. Looking for a place to play WoW and maybe other games with. I like hanging/chatting with the team outside of raid. I am always looking to run keys with guildies, usually stuck in pug hell. Happy to chat if you need more info but thanks for taking the time!",
+   "rio": {
+    "class": "Warlock",
+    "ilvl": 335,
+    "ioScore": 3562,
+    "progress": "8/9 M",
+    "rioProfile": "https://raiderio.com/characters/us/area-52/Nght",
+    "spec": "Demonology"
+   },
+   "rioError": null,
+   "rioUrl": "https://raiderio.com/characters/us/area-52/Nght",
+   "uiLink": "",
+   "wclUrl": "https://www.warcraftlogs.com/character/id/80374992",
+   "whyJoin": "Your bio in general. Log review, like to kill bosses and have fun with friends but anything but CE is a failure. Couldn't agree more. Current raid group is 3 days a week and I would prefer two. your schedule and pacing for the tier is something I am interested in."
   },
   {
    "applied": "10/7/2026 16:26:37",
@@ -230,7 +252,7 @@
    "notes": "Can reliably handle mechanics and always looking to improve",
    "rio": {
     "class": "Shaman",
-    "ilvl": 336.25,
+    "ilvl": 336,
     "ioScore": 3600,
     "progress": "9/9 M",
     "rioProfile": "https://raiderio.com/characters/us/tichondrius/Fogel",
