@@ -76,11 +76,11 @@
    "notes": "No",
    "rio": {
     "class": "Priest",
-    "ilvl": 335.812,
+    "ilvl": 336,
     "ioScore": 3335,
     "progress": "3/9 M",
     "rioProfile": "https://raiderio.com/characters/us/illidan/Uoepriest",
-    "spec": "Shadow"
+    "spec": "Discipline"
    },
    "rioError": null,
    "rioUrl": "https://www.warcraftlogs.com/character/us/illidan/uoepriest",
