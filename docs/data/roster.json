@@ -1,6 +1,6 @@
 {
- "characterCount": 43,
- "memberCount": 27,
+ "characterCount": 44,
+ "memberCount": 28,
  "members": [
   {
    "battletag": "Tsunami#12275",
@@ -31,6 +31,30 @@
     "status": "main"
    },
    "name": "Dankyas",
+   "rank": "Raider",
+   "role": "tank"
+  },
+  {
+   "battletag": "gnomez#11287",
+   "characters": [
+    {
+     "class": "Demon Hunter",
+     "inactive": false,
+     "name": "Migdh",
+     "realm": "Dalaran",
+     "spec": "Vengeance",
+     "status": "main"
+    }
+   ],
+   "main": {
+    "class": "Demon Hunter",
+    "inactive": false,
+    "name": "Migdh",
+    "realm": "Dalaran",
+    "spec": "Vengeance",
+    "status": "main"
+   },
+   "name": "Migdh",
    "rank": "Raider",
    "role": "tank"
   },
@@ -91,34 +115,26 @@
    "role": "healer"
   },
   {
-   "battletag": "Gnomez#11287",
+   "battletag": "caffyfenn#1539",
    "characters": [
     {
-     "class": "Paladin",
+     "class": "Evoker",
      "inactive": false,
-     "name": "Miglight",
-     "realm": "Dalaran",
-     "spec": "Holy",
+     "name": "Mayyhem",
+     "realm": "Kilrogg",
+     "spec": "Preservation",
      "status": "main"
-    },
-    {
-     "class": "Priest",
-     "inactive": false,
-     "name": "Popemig",
-     "realm": "Dalaran",
-     "spec": "Holy",
-     "status": "alt"
     }
    ],
    "main": {
-    "class": "Paladin",
+    "class": "Evoker",
     "inactive": false,
-    "name": "Miglight",
-    "realm": "Dalaran",
-    "spec": "Holy",
+    "name": "Mayyhem",
+    "realm": "Kilrogg",
+    "spec": "Preservation",
     "status": "main"
    },
-   "name": "Mig",
+   "name": "Mayyhem",
    "rank": "Raider",
    "role": "healer"
   },
@@ -179,6 +195,38 @@
    "role": "healer"
   },
   {
+   "battletag": "Wolfshock#11794",
+   "characters": [
+    {
+     "class": "Shaman",
+     "inactive": false,
+     "name": "Wolfshock",
+     "realm": "Bleeding Hollow",
+     "spec": "Restoration",
+     "status": "main"
+    },
+    {
+     "class": "Hunter",
+     "inactive": false,
+     "name": "Wolfxhunt",
+     "realm": "Bleeding Hollow",
+     "spec": "Marksmanship",
+     "status": "alt"
+    }
+   ],
+   "main": {
+    "class": "Shaman",
+    "inactive": false,
+    "name": "Wolfshock",
+    "realm": "Bleeding Hollow",
+    "spec": "Restoration",
+    "status": "main"
+   },
+   "name": "Wolfshock",
+   "rank": "Raider",
+   "role": "healer"
+  },
+  {
    "battletag": null,
    "characters": [
     {
@@ -231,27 +279,35 @@
    "characters": [
     {
      "class": "Rogue",
-     "inactive": false,
+     "inactive": true,
      "name": "Jarco",
      "realm": "Warsong",
      "spec": "Outlaw",
-     "status": "main"
+     "status": "inactive"
     },
     {
      "class": "Warrior",
-     "inactive": false,
+     "inactive": true,
      "name": "Jarco",
      "realm": "Moon Guard",
      "spec": "Arms",
-     "status": "alt"
+     "status": "inactive"
+    },
+    {
+     "class": "Paladin",
+     "inactive": false,
+     "name": "Jarco",
+     "realm": "Gnomeregan",
+     "spec": "Retribution",
+     "status": "main"
     }
    ],
    "main": {
-    "class": "Rogue",
+    "class": "Paladin",
     "inactive": false,
     "name": "Jarco",
-    "realm": "Warsong",
-    "spec": "Outlaw",
+    "realm": "Gnomeregan",
+    "spec": "Retribution",
     "status": "main"
    },
    "name": "Jarco",
@@ -266,7 +322,7 @@
      "inactive": false,
      "name": "Kyki",
      "realm": "Stormrage",
-     "spec": "Subtlety",
+     "spec": "Assassination",
      "status": "main"
     }
    ],
@@ -275,7 +331,7 @@
     "inactive": false,
     "name": "Kyki",
     "realm": "Stormrage",
-    "spec": "Subtlety",
+    "spec": "Assassination",
     "status": "main"
    },
    "name": "Kiki",
@@ -743,38 +799,6 @@
     "status": "main"
    },
    "name": "Uoe",
-   "rank": "Raider",
-   "role": "ranged"
-  },
-  {
-   "battletag": "Wolfshock#11794",
-   "characters": [
-    {
-     "class": "Hunter",
-     "inactive": false,
-     "name": "Wolfxhunt",
-     "realm": "Bleeding Hollow",
-     "spec": "Marksmanship",
-     "status": "main"
-    },
-    {
-     "class": "Shaman",
-     "inactive": false,
-     "name": "Wolfshock",
-     "realm": "Bleeding Hollow",
-     "spec": "Restoration",
-     "status": "alt"
-    }
-   ],
-   "main": {
-    "class": "Hunter",
-    "inactive": false,
-    "name": "Wolfxhunt",
-    "realm": "Bleeding Hollow",
-    "spec": "Marksmanship",
-    "status": "main"
-   },
-   "name": "Wolfxhunt",
    "rank": "Raider",
    "role": "ranged"
   }
