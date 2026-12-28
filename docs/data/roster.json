@@ -1,5 +1,5 @@
 {
- "characterCount": 44,
+ "characterCount": 46,
  "memberCount": 28,
  "members": [
   {
@@ -100,6 +100,14 @@
      "realm": "Area 52",
      "spec": "Mistweaver",
      "status": "main"
+    },
+    {
+     "class": "Priest",
+     "inactive": false,
+     "name": "Karthpriest",
+     "realm": "Dalaran",
+     "spec": "Discipline",
+     "status": "alt"
     }
    ],
    "main": {
@@ -355,6 +363,14 @@
      "name": "Ilovewow",
      "realm": "Illidan",
      "spec": "Arcane",
+     "status": "alt"
+    },
+    {
+     "class": "Warlock",
+     "inactive": false,
+     "name": "Lëö",
+     "realm": "Illidan",
+     "spec": "Affliction",
      "status": "alt"
     }
    ],
